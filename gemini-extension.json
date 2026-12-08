@@ -1,0 +1,25 @@
+{
+  "name": "mcp-b2b-social-video-transcripts",
+  "version": "1.0.3",
+  "description": "MCP server for B2B Social Video Transcripts: transcripts and outbound signals from TikTok, Reels, X, Threads, podcasts, and Wistia.",
+  "mcpServers": {
+    "mcp-b2b-social-video-transcripts": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-b2b-social-video-transcripts"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
