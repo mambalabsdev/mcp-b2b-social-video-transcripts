@@ -1,0 +1,52 @@
+{
+  "name": "mamba-b2b-social-video-transcripts",
+  "displayName": "B2B Social Video Transcripts",
+  "version": "1.0.3",
+  "description": "MCP server for B2B Social Video Transcripts: transcripts and outbound signals from TikTok, Reels, X, Threads, podcasts, and Wistia.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/b2b-social-video-transcripts",
+  "repository": "https://github.com/mambalabsdev/mcp-b2b-social-video-transcripts",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tiktok transcript",
+    "instagram reels transcript",
+    "podcast transcript",
+    "video transcript",
+    "buying signals",
+    "sales intelligence",
+    "outbound",
+    "icebreakers",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/b2b-social-video-transcripts",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-b2b-social-video-transcripts/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-b2b-social-video-transcripts": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-b2b-social-video-transcripts@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
