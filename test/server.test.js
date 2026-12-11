@@ -16,7 +16,7 @@ const ACTOR_REQUIRED = [];
 // Every input the live actor exposes to a buyer must be exposed by the tool.
 // Hidden schema fields are excluded by rule: source_tag is the landing page
 // attribution tag the actor sets for itself, not something a caller supplies.
-const ACTOR_INPUTS = ["ai_api_key","ai_model","ai_provider","competitors","creators","hashtags","include_commenters","include_segments","max_charge_usd","max_videos_per_creator","mode","my_company","my_product","podcast_feeds","podcast_keywords","since_days","stt_api_key","stt_fallback_api_key","stt_fallback_provider","stt_model","stt_provider","topic_filter","transcript_filter","translate_to_english","video_urls","watch_list_depth","watch_list_name","webhook_min_score","webhook_url","wistia_ids","youtube_transcript_api_key","youtube_transcript_fallback_api_key","youtube_transcript_fallback_provider","youtube_transcript_provider"];
+const ACTOR_INPUTS = ["ai_api_key","ai_model","ai_provider","competitors","creators","hashtags","icp_terms","include_commenters","include_segments","max_charge_usd","max_videos_per_creator","mode","my_company","my_product","podcast_feeds","podcast_keywords","since_days","stt_api_key","stt_fallback_api_key","stt_fallback_provider","stt_model","stt_provider","topic_filter","transcript_filter","translate_to_english","video_urls","watch_list_depth","watch_list_name","webhook_min_score","webhook_url","wistia_ids","youtube_transcript_api_key","youtube_transcript_fallback_api_key","youtube_transcript_fallback_provider","youtube_transcript_provider"];
 // The actor takes no key of any kind.
 
 // Speak MCP over stdio to the built server and return the tools/list result.

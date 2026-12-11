@@ -90,6 +90,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `since_days` | number | no | Skips videos older than this many days. Default 30. |
 | `topic_filter` | array | no | Keywords. A video whose caption, hashtags, and title match none of them is skipped before any speech-to-text call, as a free skipped_off_topic row. |
 | `transcript_filter` | array | no | Keywords matched against the spoken words. Rows are kept, with transcript_match true or false. |
+| `icp_terms` | array | no | Optional. Job titles, company names, or industries you sell to. Each row lists the ones found in icp_match_terms. Whole word, any case. |
 | `stt_provider` | string | no | openai (default), groq, deepgram, or assemblyai. Used for videos with no native subtitle or transcript. |
 | `stt_api_key` | string | no | Your own key for the provider above. Without a key, only videos with native subtitles or transcripts are transcribed; the rest return a free no_speech_track row. Never stored or logged. |
 | `stt_model` | string | no | Optional. With openai the default is gpt-4o-mini-transcribe in transcript mode and whisper-1 when timestamps are needed (outbound mode or include_segments yes), because only whisper-1 returns timestamps among OpenAI models. |
