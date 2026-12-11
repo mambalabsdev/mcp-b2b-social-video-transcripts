@@ -1,7 +1,7 @@
 {
   "name": "mamba-b2b-social-video-transcripts",
   "displayName": "B2B Social Video Transcripts",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for B2B Social Video Transcripts: transcripts and outbound signals from TikTok, Reels, X, Threads, podcasts, and Wistia.",
   "author": {
     "name": "Mamba Labs",
@@ -42,7 +42,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-b2b-social-video-transcripts@1.0.3"
+        "@mambalabsdev/mcp-b2b-social-video-transcripts@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
